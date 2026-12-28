@@ -1,0 +1,4 @@
+PHONE BILL
+Hello Mobile
+Amount due: 22.00 USD
+Due date: 2027-01-03

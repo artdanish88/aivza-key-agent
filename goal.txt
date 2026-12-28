@@ -1,0 +1,1 @@
+Tidy up this folder. Read every file, give it a clear name and put it in a fitting subfolder. Then write a file called TO PAY.txt with all bills that are due, soonest first, and the total.

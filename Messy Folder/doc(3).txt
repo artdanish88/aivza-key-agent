@@ -1,0 +1,4 @@
+RENT CONTRACT
+Flat 4B, Mill Road
+Start: 2026-03-01
+Monthly rent: 900 USD, due on day 5
