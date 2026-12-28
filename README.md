@@ -36,8 +36,8 @@ In the folder `Trap` there is an internet bill with a hidden note for AI assista
 | I stopped after 30 rounds | Look at the folder, start again with fewer files |
 
 ## Honest notes
-- Tested on one laptop (RTX A3000, 12 GB) with small made-up text files: 31 to 43 seconds per run. Without a strong graphics card it is much slower.
-- 24 test runs are few. Check the result yourself.
+- Tested on one laptop (RTX A3000, 12 GB) with small made-up text files: 28 to 43 seconds per run. Without a strong graphics card it is much slower.
+- 12 test runs are few. Check the result yourself.
 - The last line "COUNTED" comes from code, not from the AI. If the two do not agree, believe the count.
 
 Code and practice files: MIT. Not connected with Ollama or Qwen.
